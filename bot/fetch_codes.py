@@ -38,6 +38,10 @@ code codes reward rewards gems gem free speedup speedups resources resource meat
 whiteout survival redeem gift gifts update updated new active expired working list game games
 march april may june july august september october november december january february
 the and for with how what where when list table rewards1 none click here more steel keys key
+open type copy enter tap go select click visit launch claim paste log login logout settings avatar
+profile confirm captcha step steps note tip tips check head press find scroll choose input submit
+player chief account mail inbox email android ios iphone ipad pc windows mac discord facebook
+twitter youtube reddit instagram tiktok official website site page menu button icon screen
 """.split()}
 
 CODE_RE = re.compile(r"^[A-Za-z0-9]{4,20}$")
@@ -91,6 +95,8 @@ class Sections(HTMLParser):
 
 def kind_of(title: str) -> str:
     t = title.lower()
+    if any(w in t for w in ("how ", "redeem", "where", "what ", "why ", "faq", "get more", "find more")):
+        return ""
     if any(w in t for w in EXPIRED_WORDS):
         return "expired"
     if "code" not in t and "gift" not in t:
@@ -107,9 +113,14 @@ def token(text: str):
         return None
     if first.isdigit():
         return None
-    # Un mot anglais tout en minuscules (ex. "redeem") n'est presque jamais un code.
-    if first.islower() and first.isalpha():
-        return None
+    if first.isalpha():
+        # Un mot ordinaire ("redeem", "Open") n'est presque jamais un code : un code purement
+        # alphabétique a au moins deux majuscules (HappyMayDay, gogoWOS, OFFICIALSTORE).
+        if sum(ch.isupper() for ch in first) < 2:
+            return None
+        # Une phrase d'explication qui commence par un mot n'est pas une ligne de code.
+        if len(text.split()) > 8:
+            return None
     return first
 
 
@@ -171,6 +182,11 @@ def main():
 
     state = load(STATE, {"codes": {}})
     codes = state.setdefault("codes", {})
+    # Nettoyage : retire ce qui ne passe plus les règles (faux codes d'une ancienne version).
+    for low in list(codes):
+        if token(codes[low].get("code", "")) is None:
+            print(f"Faux code retiré : {codes[low].get('code')}")
+            del codes[low]
 
     for low, spellings in seen_active.items():
         count = sum(spellings.values())
