@@ -1,6 +1,122 @@
 {
-  "version": 2,
-  "codes": [],
+  "version": 3,
+  "codes": [
+    {
+      "code": "Open",
+      "reward": {
+        "en": "Free rewards",
+        "fr": "Récompenses gratuites",
+        "de": "Gratis-Belohnungen",
+        "es": "Recompensas gratis",
+        "pt": "Recompensas grátis",
+        "it": "Ricompense gratuite",
+        "ru": "Бесплатные награды",
+        "tr": "Ücretsiz ödüller",
+        "ar": "مكافآت مجانية",
+        "ko": "무료 보상",
+        "ja": "無料報酬",
+        "zh": "免费奖励",
+        "zh-TW": "免費獎勵",
+        "in": "Hadiah gratis",
+        "vi": "Phần thưởng miễn phí",
+        "th": "รางวัลฟรี"
+      },
+      "expires": "",
+      "added": "2026-11-30"
+    },
+    {
+      "code": "Type",
+      "reward": {
+        "en": "Free rewards",
+        "fr": "Récompenses gratuites",
+        "de": "Gratis-Belohnungen",
+        "es": "Recompensas gratis",
+        "pt": "Recompensas grátis",
+        "it": "Ricompense gratuite",
+        "ru": "Бесплатные награды",
+        "tr": "Ücretsiz ödüller",
+        "ar": "مكافآت مجانية",
+        "ko": "무료 보상",
+        "ja": "無料報酬",
+        "zh": "免费奖励",
+        "zh-TW": "免費獎勵",
+        "in": "Hadiah gratis",
+        "vi": "Phần thưởng miễn phí",
+        "th": "รางวัลฟรี"
+      },
+      "expires": "",
+      "added": "2026-11-30"
+    },
+    {
+      "code": "Copy",
+      "reward": {
+        "en": "Free rewards",
+        "fr": "Récompenses gratuites",
+        "de": "Gratis-Belohnungen",
+        "es": "Recompensas gratis",
+        "pt": "Recompensas grátis",
+        "it": "Ricompense gratuite",
+        "ru": "Бесплатные награды",
+        "tr": "Ücretsiz ödüller",
+        "ar": "مكافآت مجانية",
+        "ko": "무료 보상",
+        "ja": "無料報酬",
+        "zh": "免费奖励",
+        "zh-TW": "免費獎勵",
+        "in": "Hadiah gratis",
+        "vi": "Phần thưởng miễn phí",
+        "th": "รางวัลฟรี"
+      },
+      "expires": "",
+      "added": "2026-11-30"
+    },
+    {
+      "code": "gogoWOS",
+      "reward": {
+        "en": "Free rewards",
+        "fr": "Récompenses gratuites",
+        "de": "Gratis-Belohnungen",
+        "es": "Recompensas gratis",
+        "pt": "Recompensas grátis",
+        "it": "Ricompense gratuite",
+        "ru": "Бесплатные награды",
+        "tr": "Ücretsiz ödüller",
+        "ar": "مكافآت مجانية",
+        "ko": "무료 보상",
+        "ja": "無料報酬",
+        "zh": "免费奖励",
+        "zh-TW": "免費獎勵",
+        "in": "Hadiah gratis",
+        "vi": "Phần thưởng miễn phí",
+        "th": "รางวัลฟรี"
+      },
+      "expires": "",
+      "added": "2026-11-30"
+    },
+    {
+      "code": "Enter",
+      "reward": {
+        "en": "Free rewards",
+        "fr": "Récompenses gratuites",
+        "de": "Gratis-Belohnungen",
+        "es": "Recompensas gratis",
+        "pt": "Recompensas grátis",
+        "it": "Ricompense gratuite",
+        "ru": "Бесплатные награды",
+        "tr": "Ücretsiz ödüller",
+        "ar": "مكافآت مجانية",
+        "ko": "무료 보상",
+        "ja": "無料報酬",
+        "zh": "免费奖励",
+        "zh-TW": "免費獎勵",
+        "in": "Hadiah gratis",
+        "vi": "Phần thưởng miễn phí",
+        "th": "รางวัลฟรี"
+      },
+      "expires": "",
+      "added": "2026-11-30"
+    }
+  ],
   "tips": [
     {
       "fr": "Garde tes accélérations pour les jours d'événements qui les récompensent, au lieu de les utiliser au hasard.",

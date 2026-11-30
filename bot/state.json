@@ -1,0 +1,34 @@
+{
+  "codes": {
+    "open": {
+      "code": "Open",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": 2
+    },
+    "type": {
+      "code": "Type",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": 2
+    },
+    "copy": {
+      "code": "Copy",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": 2
+    },
+    "gogowos": {
+      "code": "gogoWOS",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": 4
+    },
+    "enter": {
+      "code": "Enter",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "sources": 2
+    }
+  }
+}
