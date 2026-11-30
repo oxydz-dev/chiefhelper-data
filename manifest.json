@@ -1,0 +1,7 @@
+{
+  "files": {
+    "game_data.json":    { "version": 1, "min_app": 1 },
+    "events_guide.json": { "version": 1, "min_app": 1 },
+    "content.json":      { "version": 1, "min_app": 1 }
+  }
+}

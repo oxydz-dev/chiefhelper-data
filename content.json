@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "codes": [],
+  "tips": [
+    {
+      "fr": "Garde tes accélérations pour les jours d'événements qui les récompensent, au lieu de les utiliser au hasard.",
+      "en": "Save your speedups for the event days that reward them instead of using them at random."
+    },
+    {
+      "fr": "Ne laisse jamais une file de construction ou de recherche vide : lance toujours quelque chose avant de te déconnecter.",
+      "en": "Never leave a building or research queue empty: always start something before you log off."
+    },
+    {
+      "fr": "Utilise le calculateur d'accélérations pour savoir si tu peux finir une amélioration avant de la lancer.",
+      "en": "Use the speedup calculator to check whether you can finish an upgrade before you start it."
+    }
+  ]
+}

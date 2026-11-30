@@ -1,0 +1,616 @@
+{
+ "version": 1,
+ "events": [
+  {
+   "id": "general",
+   "icon": "📌",
+   "link": null,
+   "fr": {
+    "name": "Règles d'or pour tous les événements",
+    "freq": "—",
+    "unlock": "—",
+    "goal": "Les mêmes objets rapportent des points dans plusieurs événements : le plus important est de les utiliser au bon moment.",
+    "do": [
+     "Ouvre le calendrier des événements du jeu chaque semaine.",
+     "Garde accélérateurs, Cristaux Ardents, Mithril, fragments de héros et matériaux d'animaux pour le SvS et le Roi de la Banquise.",
+     "Lis toujours la liste des tâches dans le jeu avant de dépenser : les barèmes changent avec les mises à jour.",
+     "Reste actif dans ton alliance : beaucoup de récompenses sont collectives."
+    ],
+    "dont": [
+     "Ne dépense pas tout dès que tu l'as.",
+     "Ne quitte pas ton alliance pendant un événement d'alliance (tu perds les récompenses)."
+    ]
+   },
+   "en": {
+    "name": "Golden rules for every event",
+    "freq": "—",
+    "unlock": "—",
+    "goal": "The same items score in several events: the key is using them at the right time.",
+    "do": [
+     "Check the in-game event calendar every week.",
+     "Save speedups, Fire Crystals, Mithril, hero shards and pet materials for SvS and KOI.",
+     "Always read the in-game task list before spending: values change with updates.",
+     "Stay active in your alliance: many rewards are shared."
+    ],
+    "dont": [
+     "Don't spend everything as soon as you get it.",
+     "Don't leave your alliance during an alliance event (you lose rewards)."
+    ]
+   }
+  },
+  {
+   "id": "bear",
+   "icon": "🐻",
+   "link": "BEAR",
+   "fr": {
+    "name": "Chasse à l'Ours (Bear Hunt)",
+    "freq": "Environ toutes les 47–48 h, 30 minutes",
+    "unlock": "Piège à ours d'alliance (Chaudière 5+)",
+    "goal": "Faire un maximum de dégâts à l'Ours en ralliement. Aucune perte de troupes. Récompenses selon les dégâts (pierres d'essence…).",
+    "do": [
+     "Donne des flèches explosives (missions du Phare) pour renforcer le piège : jusqu'à +25 % de dégâts.",
+     "Renforce le piège avant CHAQUE chasse : le renforcement repart à zéro après.",
+     "Rejoins avec ton meilleur héros « rejoindre » en 1re place (Jessie, Jasser, Seo-yoon, Jeronimo).",
+     "Rapproche ta ville du piège et relance dès que tes troupes reviennent."
+    ],
+    "dont": [
+     "Ne mets pas un héros sans compétence de dégâts en 1re place quand tu rejoins.",
+     "Ne change pas d'alliance juste avant (il faut ~46 h dans l'alliance).",
+     "N'oublie pas que chaque piège a son propre renforcement."
+    ]
+   },
+   "en": {
+    "name": "Bear Hunt",
+    "freq": "About every 47–48 h, 30 minutes",
+    "unlock": "Alliance Bear Trap (Furnace 5+)",
+    "goal": "Deal maximum damage to the Bear with rallies. No troop losses. Rewards scale with damage (essence stones…).",
+    "do": [
+     "Donate Explosive Arrowheads (Lighthouse missions) to enhance the trap: up to +25 % damage.",
+     "Enhance the trap before EVERY hunt: it resets afterwards.",
+     "Join with your best joiner hero first (Jessie, Jasser, Seo-yoon, Jeronimo).",
+     "Move close to the trap and relaunch as soon as troops return."
+    ],
+    "dont": [
+     "Don't put a hero without a damage skill first when joining.",
+     "Don't switch alliance right before (≈46 h needed in the alliance).",
+     "Don't forget each trap has its own enhancement."
+    ]
+   }
+  },
+  {
+   "id": "crazy_joe",
+   "icon": "🤪",
+   "link": null,
+   "fr": {
+    "name": "Crazy Joe",
+    "freq": "Environ 1 fois par mois, 40 minutes (20 vagues)",
+    "unlock": "Chaudière 7+, lancé par les R4/R5",
+    "goal": "Défendre les villes de l'alliance contre 20 vagues de bandits. Points pour chaque bandit tué. Récompenses : alliage et solution de polissage (équipement du chef).",
+    "do": [
+     "Les vagues 7, 14 et 17 n'attaquent que les joueurs EN LIGNE et rapportent plus : sois connecté.",
+     "Vagues 10 et 20 : tout le monde envoie ses troupes au QG de l'alliance.",
+     "Échange de troupes : envoie ton infanterie (et lanciers) renforcer des alliés en ligne, garde surtout tes tireurs chez toi.",
+     "L'infanterie est la plus efficace (elle frappe en premier) : environ 90 % infanterie / 10 % lanciers en renfort.",
+     "Partage tes coordonnées et renforce en priorité les joueurs en ligne et proches."
+    ],
+    "dont": [
+     "Ne soigne pas ton infanterie ni tes lanciers pendant l'événement.",
+     "Ne perds pas 2 défenses : après 2 échecs, Crazy Joe ne t'attaque plus et tu ne marques plus.",
+     "Ne reste pas hors ligne pendant les vagues 7, 14 et 17."
+    ]
+   },
+   "en": {
+    "name": "Crazy Joe",
+    "freq": "About monthly, 40 minutes (20 waves)",
+    "unlock": "Furnace 7+, started by R4/R5",
+    "goal": "Defend alliance cities against 20 bandit waves. Points per bandit killed. Rewards: alloy and polishing solution (chief gear).",
+    "do": [
+     "Waves 7, 14 and 17 only hit ONLINE players and score more: be online.",
+     "Waves 10 and 20: everyone sends troops to the Alliance HQ.",
+     "Troop swap: send your infantry (and lancers) to reinforce online allies, keep mostly marksmen at home.",
+     "Infantry is best (strikes first): about 90 % infantry / 10 % lancers when reinforcing.",
+     "Share coordinates and reinforce online, nearby players first."
+    ],
+    "dont": [
+     "Don't heal infantry or lancers during the event.",
+     "Don't fail 2 defenses: after 2 failures Joe stops attacking you and you stop scoring.",
+     "Don't be offline for waves 7, 14 and 17."
+    ]
+   }
+  },
+  {
+   "id": "foundry",
+   "icon": "🏭",
+   "link": null,
+   "fr": {
+    "name": "Bataille de la Fonderie (Foundry Battle)",
+    "freq": "Toutes les 2 semaines (en alternance avec la Mine), 60 minutes",
+    "unlock": "Chaudière 16+, alliance inscrite",
+    "goal": "Alliance contre alliance : occuper et tenir des bâtiments pour gagner des points d'Arsenal. La Fonderie impériale rapporte le plus.",
+    "do": [
+     "Vote et inscris-toi pendant les phases de préparation.",
+     "30 combattants + 10 remplaçants (ils entrent après 3 minutes) : prévois qui joue.",
+     "Garde des téléportations avancées pour te déplacer vite.",
+     "Occuper un bâtiment pour la 1re fois donne un gros bonus : partagez-vous la carte.",
+     "Laisse une petite garnison dans les bâtiments pris pour forcer l'adversaire à gaspiller ses téléportations.",
+     "Envoie les plus forts sur la Fonderie impériale."
+    ],
+    "dont": [
+     "N'envoie pas tout le monde au centre : couvre aussi les bâtiments utiles.",
+     "Tes troupes ne peuvent pas quitter le champ de bataille pendant le combat : prépare-les avant."
+    ]
+   },
+   "en": {
+    "name": "Foundry Battle",
+    "freq": "Every 2 weeks (alternating with Frostfire Mine), 60 minutes",
+    "unlock": "Furnace 16+, registered alliance",
+    "goal": "Alliance vs alliance: capture and hold buildings for Arsenal points. The Imperial Foundry gives the most.",
+    "do": [
+     "Vote and register during the prep phases.",
+     "30 fighters + 10 substitutes (they join after 3 minutes): plan who plays.",
+     "Save Advanced Teleports to move fast.",
+     "First capture of a building gives a big bonus: split the map.",
+     "Leave a small garrison in captured buildings to make the enemy waste teleports.",
+     "Send the strongest to the Imperial Foundry."
+    ],
+    "dont": [
+     "Don't send everyone to the center: cover useful buildings too.",
+     "Troops can't leave the battlefield during the fight: prepare them beforehand."
+    ]
+   }
+  },
+  {
+   "id": "frostfire",
+   "icon": "⛏️",
+   "link": null,
+   "fr": {
+    "name": "Mine de Feu glacé (Frostfire Mine)",
+    "freq": "Toutes les 2 semaines (en alternance avec la Fonderie), 30 minutes",
+    "unlock": "Chaudière 16+",
+    "goal": "Événement solo : récolter le plus d'Orichalque possible pendant que les autres joueurs peuvent t'attaquer. Sert à fabriquer l'équipement élite et mythique.",
+    "do": [
+     "Attaque les patrouilles de la mine : elles donnent de l'XP pour monter tes compétences de la mine.",
+     "Récolte sur les filons du plus haut niveau possible (ils rapportent beaucoup plus).",
+     "La téléportation est gratuite mais a 6 minutes de recharge : utilise-la pour changer de zone riche, pas seulement pour fuir.",
+     "Dans les dernières minutes, active tes bonus pour tenir la Fonderie (Smelter).",
+     "Emmène une armée de combat et de bons héros : te défendre compte autant que récolter."
+    ],
+    "dont": [
+     "Ne fais pas que récolter en ignorant les attaques.",
+     "Ne t'inquiète pas pour tes troupes : elles sont soignées après l'événement."
+    ]
+   },
+   "en": {
+    "name": "Frostfire Mine",
+    "freq": "Every 2 weeks (alternating with Foundry), 30 minutes",
+    "unlock": "Furnace 16+",
+    "goal": "Solo event: gather as much Orichalcum as possible while others can attack you. Used for elite and mythic gear.",
+    "do": [
+     "Attack Mine Patrols: they give XP for your mine skills.",
+     "Gather from the highest-level veins you can (much higher yield).",
+     "Teleport is free with a 6-minute cooldown: use it to move to rich zones, not only to flee.",
+     "In the last minutes, pop boosts to hold the Smelter.",
+     "Bring a combat army and good heroes: defending matters as much as gathering."
+    ],
+    "dont": [
+     "Don't only gather and ignore attacks.",
+     "Don't worry about troops: they are healed after the event."
+    ]
+   }
+  },
+  {
+   "id": "canyon",
+   "icon": "🏜️",
+   "link": null,
+   "fr": {
+    "name": "Affrontement du Canyon (Canyon Clash)",
+    "freq": "1 fois par mois : vote lun–mar, inscription mer–jeu, adversaires ven, bataille sam (1 h)",
+    "unlock": "Chaudière 16+, alliance dans le top 20 de puissance",
+    "goal": "3 alliances de régions différentes se battent pour capturer des bâtiments, jusqu'au palais central.",
+    "do": [
+     "Inscris-toi pendant la fenêtre mercredi–jeudi.",
+     "Gère ton carburant : chaque déplacement en consomme.",
+     "Prépare des renforts près des forteresses pour les prendre dès qu'elles ouvrent. Tenir deux forteresses donne presque la victoire.",
+     "Si ton alliance tient la citadelle, envoie des renforts en continu.",
+     "Vise au moins 10 000 points de mérite pour avoir tes récompenses personnelles."
+    ],
+    "dont": [
+     "Ne t'avance pas trop dans le camp ennemi : ton territoire devient vulnérable.",
+     "Ne rate pas l'inscription."
+    ]
+   },
+   "en": {
+    "name": "Canyon Clash",
+    "freq": "Monthly: vote Mon–Tue, register Wed–Thu, matchmaking Fri, battle Sat (1 h)",
+    "unlock": "Furnace 16+, alliance in the top 20 by power",
+    "goal": "3 alliances from different states fight to capture buildings, up to the central palace.",
+    "do": [
+     "Register during the Wednesday–Thursday window.",
+     "Manage fuel: every move costs some.",
+     "Keep reinforcements near fortresses to take them as they open. Holding two fortresses nearly wins.",
+     "If your alliance holds the citadel, keep sending reinforcements.",
+     "Reach at least 10,000 merit points for personal rewards."
+    ],
+    "dont": [
+     "Don't overextend into enemy lines: your territory becomes vulnerable.",
+     "Don't miss registration."
+    ]
+   }
+  },
+  {
+   "id": "svs",
+   "icon": "⚔️",
+   "link": "SVS",
+   "fr": {
+    "name": "Région contre Région (SvS)",
+    "freq": "Toutes les 4 semaines (en alternance avec le Roi de la Banquise), 10 jours",
+    "unlock": "Chaudière 16+",
+    "goal": "5 jours de préparation à points, puis 12 h de combat entre deux régions pour le Château du Soleil.",
+    "do": [
+     "Garde accélérateurs, Cristaux Ardents, Mithril et fragments pour le bon jour (voir l'outil SvS).",
+     "Mets un bouclier avant le combat si tu n'es pas en ligne.",
+     "Fais les soins de terrain après le combat."
+    ],
+    "dont": [
+     "N'utilise pas tes objets avant le SvS.",
+     "Ne quitte pas ton alliance avant la fin."
+    ]
+   },
+   "en": {
+    "name": "State vs State (SvS)",
+    "freq": "Every 4 weeks (alternating with King of Icefield), 10 days",
+    "unlock": "Furnace 16+",
+    "goal": "5 scoring prep days, then a 12 h battle between two states for Sunfire Castle.",
+    "do": [
+     "Save speedups, Fire Crystals, Mithril and shards for the right day (see the SvS tool).",
+     "Shield before the battle if you'll be offline.",
+     "Do Field Triage after the battle."
+    ],
+    "dont": [
+     "Don't spend your items before SvS.",
+     "Don't leave your alliance before the end."
+    ]
+   }
+  },
+  {
+   "id": "koi",
+   "icon": "👑",
+   "link": null,
+   "fr": {
+    "name": "Roi de la Banquise (King of Icefield)",
+    "freq": "Toutes les 4 semaines, 2 semaines après le SvS, 7 jours",
+    "unlock": "Après le 1er SvS de ta région (remplace le Hall des Chefs)",
+    "goal": "Plusieurs régions s'affrontent sur un thème de points par jour (construction, héros, animaux, troupes, équipement…). Médailles d'honneur aux paliers.",
+    "do": [
+     "Joue les 7 jours : chaque jour manqué fait perdre beaucoup.",
+     "Les points ressemblent au SvS : garde Cristaux Ardents, accélérateurs, fragments, pierres d'essence et composants pour le bon jour.",
+     "Jour troupes : lance un gros entraînement la veille pour qu'il finisse le jour J.",
+     "Atteins les 3e et 4e paliers du jour pour gagner les médailles d'honneur."
+    ],
+    "dont": [
+     "Ne dépense pas tes objets rares le mauvais jour.",
+     "Ne vide pas tout pour le Roi de la Banquise si le SvS arrive bientôt : vérifie le calendrier."
+    ]
+   },
+   "en": {
+    "name": "King of Icefield",
+    "freq": "Every 4 weeks, 2 weeks after SvS, 7 days",
+    "unlock": "After your state's first SvS (replaces Hall of Chiefs)",
+    "goal": "Several states compete on one scoring theme per day (construction, heroes, pets, troops, gear…). Medals of Honor at milestones.",
+    "do": [
+     "Play all 7 days: every missed day costs a lot.",
+     "Scoring is close to SvS: save Fire Crystals, speedups, shards, essence stones and widgets for the right day.",
+     "Troop day: start a big training the day before so it finishes on the day.",
+     "Reach the 3rd and 4th daily milestones for Medals of Honor."
+    ],
+    "dont": [
+     "Don't spend rare items on the wrong day.",
+     "Don't empty everything for KOI if SvS is close: check the calendar."
+    ]
+   }
+  },
+  {
+   "id": "hoc",
+   "icon": "🏛️",
+   "link": null,
+   "fr": {
+    "name": "Hall des Chefs (Hall of Chiefs)",
+    "freq": "Toutes les 2 semaines, pour les jeunes régions (génération 1–2)",
+    "unlock": "Début de partie ; remplacé par le Roi de la Banquise",
+    "goal": "Un thème de points par jour (construction, héros, bêtes, troupes, équipement…). Le top 10 gagne des fragments de Jeronimo.",
+    "do": [
+     "Regarde les thèmes des prochains jours et garde tes ressources pour eux.",
+     "Concentre-toi sur les tâches qui rapportent le plus (bêtes, entraînement de troupes).",
+     "Sans dépenser, vise les paliers de récompenses plutôt que le top 10."
+    ],
+    "dont": [
+     "Ne dépense pas tes accélérateurs entre deux Halls des Chefs sans raison."
+    ]
+   },
+   "en": {
+    "name": "Hall of Chiefs",
+    "freq": "Every 2 weeks, for young states (generation 1–2)",
+    "unlock": "Early game; replaced by King of Icefield",
+    "goal": "One scoring theme per day (construction, heroes, beasts, troops, gear…). Top 10 earns Jeronimo shards.",
+    "do": [
+     "Check upcoming themes and save resources for them.",
+     "Focus on the highest-scoring tasks (beasts, troop training).",
+     "Without spending, aim for milestone rewards rather than top 10."
+    ],
+    "dont": [
+     "Don't burn speedups between two Halls of Chiefs without reason."
+    ]
+   }
+  },
+  {
+   "id": "showdown",
+   "icon": "🤝",
+   "link": null,
+   "fr": {
+    "name": "Duel d'Alliances (Alliance Showdown)",
+    "freq": "1 fois par mois (souvent après le SvS), 6,5 jours",
+    "unlock": "Membre d'une alliance",
+    "goal": "Chaque jour, ton alliance affronte une autre alliance sur des tâches. L'alliance qui marque le plus gagne un point de victoire.",
+    "do": [
+     "Participe tous les jours : chaque jour est un match.",
+     "Récupère les 5 coffres quotidiens.",
+     "Escorter ou piller un camion rapporte 10 000 points.",
+     "Utiliser des Cristaux Ardents (1 250), Cristaux raffinés (18 750) et fragments de Cristal Ardent (625) rapporte beaucoup."
+    ],
+    "dont": [
+     "Ne saute pas un jour.",
+     "N'utilise pas ici ce que tu gardes pour le SvS si le SvS rapporte plus."
+    ]
+   },
+   "en": {
+    "name": "Alliance Showdown",
+    "freq": "Monthly (often after SvS), 6.5 days",
+    "unlock": "Alliance member",
+    "goal": "Each day your alliance faces another alliance on tasks. The higher score wins a victory point.",
+    "do": [
+     "Take part every day: each day is a match.",
+     "Claim the 5 daily chests.",
+     "Escorting or raiding a truck gives 10,000 points.",
+     "Fire Crystals (1,250), Refined (18,750) and FC Shards (625) score well."
+    ],
+    "dont": [
+     "Don't skip a day.",
+     "Don't use here what you're saving for SvS if SvS scores more."
+    ]
+   }
+  },
+  {
+   "id": "mobilization",
+   "icon": "📋",
+   "link": null,
+   "fr": {
+    "name": "Mobilisation d'Alliance (Alliance Mobilization)",
+    "freq": "1 fois par mois, 6 jours",
+    "unlock": "Membre d'une alliance, tous niveaux",
+    "goal": "Accomplir des missions qui rapportent des points personnels et d'alliance pour monter de ligue.",
+    "do": [
+     "Fais un maximum de missions variées : elles sont prévues pour tous les niveaux.",
+     "Coordonne-toi avec l'alliance sur les missions qui rapportent le plus."
+    ],
+    "dont": [
+     "Ne laisse pas tes missions se perdre : renouvelle-les dès que possible."
+    ]
+   },
+   "en": {
+    "name": "Alliance Mobilization",
+    "freq": "Monthly, 6 days",
+    "unlock": "Alliance member, any level",
+    "goal": "Complete missions for personal and alliance points to climb leagues.",
+    "do": [
+     "Do as many varied missions as you can: they suit all levels.",
+     "Coordinate with your alliance on the best-paying missions."
+    ],
+    "dont": [
+     "Don't let missions go to waste: refresh them when you can."
+    ]
+   }
+  },
+  {
+   "id": "championship",
+   "icon": "🏆",
+   "link": null,
+   "fr": {
+    "name": "Championnat d'Alliance (Alliance Championship)",
+    "freq": "Chaque semaine",
+    "unlock": "Alliance inscrite par les R4/R5",
+    "goal": "6 alliances de force proche, 5 manches. Chaque combat se joue sur 3 couloirs (gauche, centre, droite) : 2 couloirs gagnés = manche gagnée.",
+    "do": [
+     "Répartissez troupes et héros dans les couloirs AVANT le combat.",
+     "Placez vos plus forts là où l'adversaire est le plus faible."
+    ],
+    "dont": [
+     "Ne laisse pas la répartition au hasard."
+    ]
+   },
+   "en": {
+    "name": "Alliance Championship",
+    "freq": "Weekly",
+    "unlock": "Alliance registered by R4/R5",
+    "goal": "6 alliances of similar strength, 5 rounds. Each fight has 3 lanes (left, middle, right): win 2 lanes to win the round.",
+    "do": [
+     "Assign troops and heroes to lanes BEFORE the fight.",
+     "Put your strongest where the enemy is weakest."
+    ],
+    "dont": [
+     "Don't leave lane assignment to chance."
+    ]
+   }
+  },
+  {
+   "id": "fortress",
+   "icon": "🏰",
+   "link": null,
+   "fr": {
+    "name": "Batailles de Forteresse (Fortress Battles)",
+    "freq": "Chaque vendredi, saisons de 8 semaines",
+    "unlock": "Alliance inscrite",
+    "goal": "Les alliances de ta région se battent pour 12 forteresses et 4 bastions qui donnent des bonus.",
+    "do": [
+     "Synchronise l'attaque et la défense avec ton alliance.",
+     "Renforce les forteresses tenues par ton alliance."
+    ],
+    "dont": [
+     "Ne laisse pas une forteresse prise sans défense."
+    ]
+   },
+   "en": {
+    "name": "Fortress Battles",
+    "freq": "Every Friday, 8-week seasons",
+    "unlock": "Registered alliance",
+    "goal": "Alliances in your state fight for 12 fortresses and 4 strongholds that give bonuses.",
+    "do": [
+     "Time attacks and defense with your alliance.",
+     "Reinforce fortresses your alliance holds."
+    ],
+    "dont": [
+     "Don't leave a captured fortress undefended."
+    ]
+   }
+  },
+  {
+   "id": "armament",
+   "icon": "🛠️",
+   "link": null,
+   "fr": {
+    "name": "Compétition d'Armement & Projet Officier",
+    "freq": "Événements de 2 jours qui s'enchaînent toutes les 2 semaines",
+    "unlock": "Selon ta progression",
+    "goal": "Points pour utiliser certains matériaux : plans (équipement du chef), pierres d'essence, Cristaux Ardents, plans de talismans selon la version.",
+    "do": [
+     "Ordre habituel : Armement (plans) → Officier (pierres d'essence) → Armement (Cristaux Ardents) → Officier (plans de talismans).",
+     "Garde le matériau du prochain événement pour atteindre les paliers.",
+     "Vérifie la liste des tâches dans le jeu avant de dépenser : elle change selon la version."
+    ],
+    "dont": [
+     "Ne dépense pas des objets rares (Mithril, Cristaux raffinés) juste pour un palier si le SvS ou le Roi de la Banquise arrive."
+    ]
+   },
+   "en": {
+    "name": "Armament Competition & Officer Project",
+    "freq": "Chained 2-day events every 2 weeks",
+    "unlock": "Depends on progression",
+    "goal": "Points for using specific materials: design plans (chief gear), essence stones, Fire Crystals, charm designs depending on the version.",
+    "do": [
+     "Usual order: Armament (plans) → Officer (essence stones) → Armament (Fire Crystals) → Officer (charm designs).",
+     "Save the next event's material to reach milestones.",
+     "Check the in-game task list before spending: it varies by version."
+    ],
+    "dont": [
+     "Don't spend rare items (Mithril, Refined FC) just for a milestone if SvS or KOI is coming."
+    ]
+   }
+  },
+  {
+   "id": "mercenary",
+   "icon": "🗡️",
+   "link": null,
+   "fr": {
+    "name": "Prestige de Mercenaire (Mercenary Prestige)",
+    "freq": "Régulier (environ 1 fois par mois)",
+    "unlock": "Selon ta progression",
+    "goal": "Défis personnels (vagues de plus en plus dures) et défis d'alliance contre des boss. Points de prestige pour la boutique.",
+    "do": [
+     "Éclaire (scout) l'ennemi avant d'attaquer pour choisir la bonne formation.",
+     "Monte la difficulté petit à petit.",
+     "Participe aux boss d'alliance : tout le monde y gagne."
+    ],
+    "dont": [
+     "N'attaque pas à l'aveugle un niveau trop dur : tu perds des tentatives."
+    ]
+   },
+   "en": {
+    "name": "Mercenary Prestige",
+    "freq": "Recurring (about monthly)",
+    "unlock": "Depends on progression",
+    "goal": "Personal challenges (harder waves) and alliance boss challenges. Prestige points for the shop.",
+    "do": [
+     "Scout the enemy before attacking to pick the right formation.",
+     "Raise difficulty step by step.",
+     "Join alliance bosses: everyone benefits."
+    ],
+    "dont": [
+     "Don't blindly attack a level that's too hard: you waste attempts."
+    ]
+   }
+  },
+  {
+   "id": "labyrinth",
+   "icon": "🌀",
+   "link": null,
+   "fr": {
+    "name": "Labyrinthe (Labyrinth)",
+    "freq": "Permanent, zones ouvertes certains jours de la semaine",
+    "unlock": "Chaudière 9+",
+    "goal": "6 zones, chacune liée à une partie de ton compte (animaux, héros…). Tu avances d'étage en étage et gagnes des jetons pour la boutique.",
+    "do": [
+     "Fais tes tentatives chaque jour où ta zone est ouverte.",
+     "Améliore la partie de ton compte liée à la zone (ex. animaux pour la Grotte des monstres).",
+     "Achète en priorité les objets rares dans la boutique du Labyrinthe (Mithril, Cristaux Ardents selon ce qui est proposé)."
+    ],
+    "dont": [
+     "Ne laisse pas tes tentatives se perdre : les étages se réinitialisent."
+    ]
+   },
+   "en": {
+    "name": "Labyrinth",
+    "freq": "Permanent, zones open on set weekdays",
+    "unlock": "Furnace 9+",
+    "goal": "6 zones, each tied to part of your account (pets, heroes…). Climb floors and earn shop tokens.",
+    "do": [
+     "Use your attempts every day your zone is open.",
+     "Improve the account part tied to the zone (e.g. pets for the Cave of Monsters).",
+     "Buy rare items first in the Labyrinth shop (Mithril, Fire Crystals depending on stock)."
+    ],
+    "dont": [
+     "Don't waste attempts: floors reset."
+    ]
+   }
+  },
+  {
+   "id": "wheel",
+   "icon": "🎡",
+   "link": null,
+   "fr": {
+    "name": "Roue de la Chance (Lucky Wheel)",
+    "freq": "Régulière, souvent avec un héros mythique à gagner",
+    "unlock": "—",
+    "goal": "Tourner la roue avec des gemmes pour des fragments de héros (souvent le moyen gratuit d'avoir un héros mythique par génération).",
+    "do": [
+     "Garde tes tours pour le jour 2 ou 3 du SvS ou le Roi de la Banquise : 8 000 points par tour.",
+     "Atteins les paliers de tours qui donnent des fragments bonus."
+    ],
+    "dont": [
+     "Ne tourne pas au hasard en dehors d'un événement à points si tu peux attendre."
+    ]
+   },
+   "en": {
+    "name": "Lucky Wheel",
+    "freq": "Recurring, often with a mythic hero",
+    "unlock": "—",
+    "goal": "Spin with gems for hero shards (often the free way to get one mythic hero per generation).",
+    "do": [
+     "Save spins for SvS Day 2 or 3 or KOI: 8,000 points per spin.",
+     "Reach spin milestones that give bonus shards."
+    ],
+    "dont": [
+     "Don't spin outside a scoring event if you can wait."
+    ]
+   }
+  }
+ ],
+ "sources": [
+  "bluestacks.com (recurring events, Crazy Joe, Foundry, Canyon, Frostfire)",
+  "whiteoutsurvival.app (Crazy Joe)",
+  "heaven-guardian.com",
+  "onechilledgamer.com",
+  "mobi.gg",
+  "outof.games (Armament/Officer)",
+  "theriagames.com",
+  "lootbar.gg"
+ ]
+}
