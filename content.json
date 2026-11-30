@@ -1,18 +1,60 @@
 {
-  "version": 1,
+  "version": 2,
   "codes": [],
   "tips": [
     {
       "fr": "Garde tes accélérations pour les jours d'événements qui les récompensent, au lieu de les utiliser au hasard.",
-      "en": "Save your speedups for the event days that reward them instead of using them at random."
+      "en": "Save your speedups for the event days that reward them instead of using them at random.",
+      "de": "Spare deine Beschleuniger für die Event-Tage, die sie belohnen, statt sie zufällig zu nutzen.",
+      "es": "Guarda tus aceleradores para los días de evento que los recompensan, en lugar de usarlos al azar.",
+      "pt": "Guarde seus aceleradores para os dias de evento que os recompensam, em vez de usá-los ao acaso.",
+      "it": "Tieni gli acceleratori per i giorni evento che li premiano, invece di usarli a caso.",
+      "ru": "Копи ускорения на дни событий, где они дают награды, а не трать их как попало.",
+      "tr": "Hızlandırıcılarını rastgele kullanmak yerine onları ödüllendiren etkinlik günlerine sakla.",
+      "ar": "ادّخر مسرّعاتك لأيام الأحداث التي تكافئها بدل استخدامها عشوائيًا.",
+      "ko": "가속을 아무 때나 쓰지 말고 보상을 주는 이벤트 날을 위해 아껴 두세요.",
+      "ja": "加速は適当に使わず、報酬のあるイベント日のために取っておきましょう。",
+      "zh": "把加速留给有奖励的活动日，而不是随便使用。",
+      "zh-TW": "把加速留給有獎勵的活動日，而不是隨便使用。",
+      "in": "Simpan percepatanmu untuk hari event yang memberinya hadiah, jangan dipakai sembarangan.",
+      "vi": "Để dành tăng tốc cho những ngày sự kiện có thưởng thay vì dùng bừa.",
+      "th": "เก็บตัวเร่งไว้ใช้ในวันกิจกรรมที่ให้รางวัล แทนการใช้แบบสุ่ม"
     },
     {
       "fr": "Ne laisse jamais une file de construction ou de recherche vide : lance toujours quelque chose avant de te déconnecter.",
-      "en": "Never leave a building or research queue empty: always start something before you log off."
+      "en": "Never leave a building or research queue empty: always start something before you log off.",
+      "de": "Lass nie eine Bau- oder Forschungsschleife leer: Starte immer etwas, bevor du dich ausloggst.",
+      "es": "Nunca dejes vacía una cola de construcción o investigación: lanza siempre algo antes de desconectarte.",
+      "pt": "Nunca deixe uma fila de construção ou pesquisa vazia: sempre inicie algo antes de sair.",
+      "it": "Non lasciare mai vuota una coda di costruzione o ricerca: avvia sempre qualcosa prima di disconnetterti.",
+      "ru": "Никогда не оставляй очередь строительства или исследований пустой: всегда запускай что-нибудь перед выходом.",
+      "tr": "İnşaat veya araştırma sırasını asla boş bırakma: çıkmadan önce mutlaka bir şey başlat.",
+      "ar": "لا تترك طابور بناء أو بحث فارغًا أبدًا: ابدأ دائمًا شيئًا قبل الخروج.",
+      "ko": "건설이나 연구 대기열을 절대 비워 두지 마세요: 로그아웃 전에 항상 무언가를 시작하세요.",
+      "ja": "建設や研究の枠を空けたままにしないで：ログアウト前に必ず何か始めましょう。",
+      "zh": "永远不要让建造或研究队列空着：下线前一定要开始点什么。",
+      "zh-TW": "永遠不要讓建造或研究隊列空著：下線前一定要開始點什麼。",
+      "in": "Jangan pernah biarkan antrean bangun atau riset kosong: selalu mulai sesuatu sebelum logout.",
+      "vi": "Đừng bao giờ để trống hàng chờ xây hoặc nghiên cứu: luôn bắt đầu thứ gì đó trước khi thoát.",
+      "th": "อย่าปล่อยคิวก่อสร้างหรือวิจัยว่างเด็ดขาด: เริ่มอะไรสักอย่างก่อนออฟไลน์เสมอ"
     },
     {
       "fr": "Utilise le calculateur d'accélérations pour savoir si tu peux finir une amélioration avant de la lancer.",
-      "en": "Use the speedup calculator to check whether you can finish an upgrade before you start it."
+      "en": "Use the speedup calculator to check whether you can finish an upgrade before you start it.",
+      "de": "Nutze den Beschleuniger-Rechner, um vor dem Start zu prüfen, ob du ein Upgrade fertigstellen kannst.",
+      "es": "Usa la calculadora de aceleradores para saber si puedes terminar una mejora antes de empezarla.",
+      "pt": "Use a calculadora de aceleradores para saber se você consegue terminar uma melhoria antes de começá-la.",
+      "it": "Usa il calcolatore di acceleratori per sapere se puoi finire un potenziamento prima di avviarlo.",
+      "ru": "Пользуйся калькулятором ускорений, чтобы узнать, успеешь ли закончить улучшение, прежде чем его начинать.",
+      "tr": "Bir yükseltmeye başlamadan önce bitirip bitiremeyeceğini görmek için hızlandırıcı hesaplayıcısını kullan.",
+      "ar": "استخدم حاسبة المسرّعات لتعرف إن كان بإمكانك إنهاء الترقية قبل أن تبدأها.",
+      "ko": "업그레이드를 시작하기 전에 가속 계산기로 끝낼 수 있는지 확인하세요.",
+      "ja": "アップグレードを始める前に、加速計算ツールで完了できるか確認しましょう。",
+      "zh": "开始升级前，先用加速计算器看看能否完成。",
+      "zh-TW": "開始升級前，先用加速計算器看看能否完成。",
+      "in": "Pakai kalkulator percepatan untuk tahu apakah kamu bisa menyelesaikan peningkatan sebelum memulainya.",
+      "vi": "Dùng máy tính tăng tốc để biết bạn có thể hoàn tất nâng cấp hay không trước khi bắt đầu.",
+      "th": "ใช้เครื่องคำนวณตัวเร่งเพื่อดูว่าอัปเกรดได้เสร็จไหมก่อนเริ่ม"
     }
   ]
 }
